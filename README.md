@@ -103,5 +103,3 @@ The analysis was performed based on:
 **Saumay Gupta**
 
 This project is part of my **Data Analysis / Machine Learning learning journey**.
-
-## 📂 Project Structure
